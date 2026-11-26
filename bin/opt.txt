@@ -1,4 +1,4 @@
-mode=9;  
-time=987456; 
-time2=12587; 
-playnum=31;  
+mode=12  
+time=20; 
+time2=10; 
+playnum=9;  
